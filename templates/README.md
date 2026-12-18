@@ -28,7 +28,7 @@ track:               # validate | mlp | improve (copied from PRODUCT.md)
 ---
 ```
 
-Only a person changes `status` to `approved`. Agents may set `draft` or `in-review`.
+Agents set `draft` or `in-review`. A file becomes `approved` only when a person explicitly approves it; the agent then records the status, who and when.
 
 ## Rules for all files
 
