@@ -1,0 +1,14 @@
+{
+  "name": "pm-ux-toolkit-marketplace",
+  "description": "Concept-to-prototype toolkit for product managers, business analysts and UX.",
+  "owner": {
+    "name": "pm-ux-toolkit maintainers"
+  },
+  "plugins": [
+    {
+      "name": "pm-ux-toolkit",
+      "source": "./",
+      "description": "Work-type triage, discovery coaching and shared product workspace templates. More roles (metrics, UX designer, build brief) arrive in later versions."
+    }
+  ]
+}
