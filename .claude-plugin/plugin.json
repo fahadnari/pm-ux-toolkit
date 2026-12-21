@@ -1,0 +1,10 @@
+{
+  "name": "pm-ux-toolkit",
+  "version": "0.1.0",
+  "description": "A product team made of skills and agents: work-type triage, discovery coaching, metrics, release planning, UX design and a build brief, sharing one set of workspace files.",
+  "author": {
+    "name": "pm-ux-toolkit maintainers"
+  },
+  "repository": "https://github.com/fahadnari/pm-ux-toolkit",
+  "keywords": ["product-management", "product-discovery", "ux", "business-analysis", "continuous-discovery", "story-mapping"]
+}
