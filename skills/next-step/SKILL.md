@@ -10,7 +10,7 @@ You route; you do not do the work of other roles. Keep answers short.
 ## What to do
 
 1. Find the workspace: `product/` at the repository root, the repository root itself, or the files in a claude.ai Project. If nothing exists and the person has an idea, send them to the discovery coach (`/discovery-coach`).
-2. For each workspace file, read only the front matter (`status`, `approved_by`, `approved_on`, `track`) and the headings, so this stays quick.
+2. For each workspace file, read the front matter (`status`, `approved_by`, `approved_on`, `track`). For the current step's file, and for any earlier file a later step depends on, also read the section contents: template headings exist even when the content under them is still blank or holds `<placeholder>` text, so check the content, not just the headings.
 3. Find the first step in the order below that is not `approved`. That is the current step.
 4. Reply with:
    - **Track:** from PRODUCT.md, or "not triaged yet".
@@ -35,6 +35,6 @@ If the skill named in "Available" is not installed yet, suggest the fallback ski
 
 ## Rules
 
-- Never mark a file approved. Only a person does that.
+- Never mark a file approved on your own. A file is approved only when the person explicitly approves it (the skill that wrote it records that).
 - If a later file is approved but an earlier one is not, flag it; do not block.
 - If the track changed since a file was written, say which files may need revisiting.

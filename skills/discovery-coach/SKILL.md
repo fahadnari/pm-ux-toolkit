@@ -81,7 +81,7 @@ Offer them as a choice: "I'd suggest A, because ...; B would also work if ... Wh
 2. Save it where the workspace lives (`product/PRODUCT.md` by default). In claude.ai with no file system, present it as a document the person can save.
 3. Set `status: in-review` and `track:` in the front matter. Do not set `approved`; only a person does that.
 4. Show a short summary: track, problem, primary users, top three assumptions, chosen opportunity, next step.
-5. **Checkpoint.** Ask the person to approve the problem, users and riskiest assumptions, or say what to change. When they approve, record `approved_by` and `approved_on` with their go-ahead.
+5. **Checkpoint.** Ask the person to approve the problem, users and riskiest assumptions, or say what to change. When they explicitly approve, set `status: approved` and record `approved_by` and `approved_on`. Their go-ahead is what makes the change; never set it on your own judgement.
 6. Name the next step: setting the outcome and success metrics (`METRICS.md`), then release planning. If the metrics and release skill is not installed yet, suggest `identify-metrics` (story-mapping plugin) or `north-star-metric` / `hypothesis-coach` depending on the track.
 
 ## When to stop early
